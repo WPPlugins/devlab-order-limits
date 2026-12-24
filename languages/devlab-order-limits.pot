@@ -1,0 +1,358 @@
+# Copyright (C) 2026 CodersGround
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-06T16:42:12+00:00\n"
+"Project-Id-Version: DevLab Order Limits for WooCommerce 0.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/devlab-order-limits\n"
+"X-Domain: devlab-order-limits\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: devlab-order-limits.php:3
+msgid "DevLab Order Limits for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: devlab-order-limits.php:4
+msgid "Set subtotal and item count limits, product and category quantity rules, and pack sizes by shopper role."
+msgstr ""
+
+#. Author of the plugin
+#: devlab-order-limits.php:11
+msgid "CodersGround"
+msgstr ""
+
+#. Author URI of the plugin
+#: devlab-order-limits.php:12
+msgid "https://codersground.com/"
+msgstr ""
+
+#: devlab-order-limits.php:63
+msgid "DevLab Order Limits requires WooCommerce 9.9 or later."
+msgstr ""
+
+#: includes/class-dlol-admin.php:20
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dlol-admin.php:28
+#: includes/class-dlol-admin.php:29
+#: includes/class-dlol-admin.php:319
+msgid "Order Limits"
+msgstr ""
+
+#: includes/class-dlol-admin.php:50
+#: includes/class-dlol-admin.php:57
+msgid "The form was incomplete. Your saved rules are still active."
+msgstr ""
+
+#: includes/class-dlol-admin.php:73
+msgid "Choose valid products or variations to exclude from order-wide limits."
+msgstr ""
+
+#: includes/class-dlol-admin.php:89
+msgid "Enter whole item counts and a maximum at least as large as the minimum."
+msgstr ""
+
+#: includes/class-dlol-admin.php:92
+msgid "The maximum subtotal must be at least the minimum subtotal."
+msgstr ""
+
+#: includes/class-dlol-admin.php:110
+msgid "The order limits could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-dlol-admin.php:218
+msgid "Enter a minimum subtotal using the decimal precision set in WooCommerce."
+msgstr ""
+
+#: includes/class-dlol-admin.php:219
+msgid "Enter a maximum subtotal using the decimal precision set in WooCommerce."
+msgstr ""
+
+#: includes/class-dlol-admin.php:239
+msgid "This selection already has a rule."
+msgstr ""
+
+#: includes/class-dlol-admin.php:245
+msgid "Choose an available category."
+msgstr ""
+
+#: includes/class-dlol-admin.php:245
+msgid "Choose an available product or variation."
+msgstr ""
+
+#: includes/class-dlol-admin.php:247
+msgid "Enter a positive whole number for a quantity limit or a pack size of at least two."
+msgstr ""
+
+#: includes/class-dlol-admin.php:249
+msgid "The maximum must be at least the minimum quantity."
+msgstr ""
+
+#: includes/class-dlol-admin.php:251
+msgid "The minimum and maximum must allow at least one valid pack quantity."
+msgstr ""
+
+#. translators: 1: Category rule row number. 2: Explanation of what must be corrected.
+#: includes/class-dlol-admin.php:257
+#, php-format
+msgid "Category rule %1$d: %2$s"
+msgstr ""
+
+#. translators: 1: Product rule row number. 2: Explanation of what must be corrected.
+#: includes/class-dlol-admin.php:260
+#, php-format
+msgid "Product rule %1$d: %2$s"
+msgstr ""
+
+#: includes/class-dlol-admin.php:291
+msgid "Guest"
+msgstr ""
+
+#: includes/class-dlol-admin.php:296
+msgid "All shoppers"
+msgstr ""
+
+#: includes/class-dlol-admin.php:312
+msgid "Order limits saved."
+msgstr ""
+
+#: includes/class-dlol-admin.php:315
+msgid "Subtotal limits are paused because the store currency changed. Review the amounts and select the current currency to enable them again."
+msgstr ""
+
+#: includes/class-dlol-admin.php:325
+msgid "Minimum cart subtotal"
+msgstr ""
+
+#: includes/class-dlol-admin.php:328
+msgid "Counts products before coupons, shipping, and fees. Tax follows the cart price display setting. Leave blank to disable the minimum."
+msgstr ""
+
+#: includes/class-dlol-admin.php:332
+msgid "Maximum cart subtotal"
+msgstr ""
+
+#: includes/class-dlol-admin.php:335
+msgid "Counts products before coupons, shipping, and fees. Tax follows the cart price display setting. Leave blank to disable the maximum."
+msgstr ""
+
+#: includes/class-dlol-admin.php:340
+msgid "Subtotal currency"
+msgstr ""
+
+#. translators: %s: Currency code.
+#: includes/class-dlol-admin.php:344
+#, php-format
+msgid "Use the current store currency (%s) for these amounts"
+msgstr ""
+
+#: includes/class-dlol-admin.php:350
+msgid "Minimum items per order"
+msgstr ""
+
+#: includes/class-dlol-admin.php:354
+msgid "Maximum items per order"
+msgstr ""
+
+#: includes/class-dlol-admin.php:358
+#: includes/class-dlol-admin.php:360
+msgid "Exclude from order-wide limits"
+msgstr ""
+
+#: includes/class-dlol-admin.php:360
+#: includes/class-dlol-admin.php:445
+msgid "Search products"
+msgstr ""
+
+#: includes/class-dlol-admin.php:365
+msgid "Excluded items still follow their product and category rules. Selecting a variable product excludes all its variations from the order totals."
+msgstr ""
+
+#: includes/class-dlol-admin.php:369
+#: includes/class-dlol-admin.php:370
+msgid "Roles for order-wide limits"
+msgstr ""
+
+#: includes/class-dlol-admin.php:373
+msgid "Product rules"
+msgstr ""
+
+#: includes/class-dlol-admin.php:374
+msgid "A variable product rule counts all its variations together. A rule for one variation also applies when both rules match."
+msgstr ""
+
+#: includes/class-dlol-admin.php:376
+msgid "Category rules"
+msgstr ""
+
+#: includes/class-dlol-admin.php:377
+msgid "Each category rule counts matching items together, including items from subcategories. All matching category, product, and variation rules apply."
+msgstr ""
+
+#: includes/class-dlol-admin.php:380
+msgid "Save order limits"
+msgstr ""
+
+#: includes/class-dlol-admin.php:414
+msgid "Product category"
+msgstr ""
+
+#: includes/class-dlol-admin.php:414
+msgid "Product or variation"
+msgstr ""
+
+#: includes/class-dlol-admin.php:415
+msgid "Add category rule"
+msgstr ""
+
+#: includes/class-dlol-admin.php:415
+msgid "Add product rule"
+msgstr ""
+
+#: includes/class-dlol-admin.php:422
+#: includes/class-dlol-admin.php:473
+msgid "Minimum per order"
+msgstr ""
+
+#: includes/class-dlol-admin.php:423
+#: includes/class-dlol-admin.php:474
+msgid "Maximum per order"
+msgstr ""
+
+#: includes/class-dlol-admin.php:424
+#: includes/class-dlol-admin.php:475
+msgid "Pack size"
+msgstr ""
+
+#: includes/class-dlol-admin.php:425
+#: includes/class-dlol-admin.php:476
+msgid "Shopper roles"
+msgstr ""
+
+#: includes/class-dlol-admin.php:426
+msgid "Actions"
+msgstr ""
+
+#: includes/class-dlol-admin.php:445
+msgid "Search categories"
+msgstr ""
+
+#. translators: %s: Category rule number in the settings table.
+#: includes/class-dlol-admin.php:449
+#, php-format
+msgid "Remove category rule %s"
+msgstr ""
+
+#. translators: %s: Product rule number in the settings table.
+#: includes/class-dlol-admin.php:452
+#, php-format
+msgid "Remove product rule %s"
+msgstr ""
+
+#: includes/class-dlol-admin.php:470
+msgid "This rule is inactive until its selection is restored or replaced."
+msgstr ""
+
+#: includes/class-dlol-admin.php:477
+msgid "Remove"
+msgstr ""
+
+#. translators: %d: Unavailable WooCommerce product or category ID.
+#: includes/class-dlol-admin.php:488
+#, php-format
+msgid "Unavailable selection #%d"
+msgstr ""
+
+#. translators: 1: Category name. 2: Summary of the category's order limits.
+#: includes/class-dlol-product-notice.php:134
+#, php-format
+msgid "Combined across “%1$s” products: %2$s"
+msgstr ""
+
+#. translators: %s: Summary of the selected variation's order limits.
+#: includes/class-dlol-product-notice.php:147
+#, php-format
+msgid "Selected variation: %s"
+msgstr ""
+
+#. translators: %s: Minimum quantity.
+#: includes/class-dlol-product-notice.php:160
+#, php-format
+msgid "Buy at least %s per order."
+msgstr ""
+
+#. translators: %s: Maximum quantity.
+#: includes/class-dlol-product-notice.php:164
+#, php-format
+msgid "Limit of %s per order."
+msgstr ""
+
+#. translators: %s: Pack size.
+#: includes/class-dlol-product-notice.php:168
+#, php-format
+msgid "Sold in multiples of %s."
+msgstr ""
+
+#. translators: 1: Minimum item count. 2: Current eligible item count.
+#: includes/class-dlol-validation.php:89
+#, php-format
+msgid "Add products to meet the order minimum of %1$s items. Your cart has %2$s items that count."
+msgstr ""
+
+#. translators: 1: Maximum item count. 2: Current eligible item count.
+#: includes/class-dlol-validation.php:93
+#, php-format
+msgid "Reduce your cart to %1$s items or fewer. Your cart has %2$s items that count."
+msgstr ""
+
+#. translators: %s: Amount the shopper must add to the cart subtotal.
+#: includes/class-dlol-validation.php:101
+#, php-format
+msgid "Add %s more in products to meet the order minimum."
+msgstr ""
+
+#. translators: %s: Amount by which the cart subtotal exceeds the maximum.
+#: includes/class-dlol-validation.php:105
+#, php-format
+msgid "Remove at least %s in products to meet the order maximum."
+msgstr ""
+
+#. translators: %s: Product category name.
+#: includes/class-dlol-validation.php:166
+#, php-format
+msgid "products in “%s”"
+msgstr ""
+
+#. translators: %s: Product or variation name.
+#: includes/class-dlol-validation.php:173
+#, php-format
+msgctxt "shopper-facing product name"
+msgid "“%s”"
+msgstr ""
+
+#. translators: 1: Product name or category scope. 2: Minimum number of units. 3: Number of units in the cart.
+#: includes/class-dlol-validation.php:182
+#, php-format
+msgid "Buy at least %2$s of %1$s per order, or remove the matching items. Your cart contains %3$s."
+msgstr ""
+
+#. translators: 1: Product name or category scope. 2: Maximum number of units. 3: Number of units in the cart.
+#: includes/class-dlol-validation.php:191
+#, php-format
+msgid "You can buy up to %2$s of %1$s per order. Your cart contains %3$s."
+msgstr ""
+
+#. translators: 1: Product name or category scope. 2: Pack size. 3: Suggested valid quantity.
+#: includes/class-dlol-validation.php:204
+#, php-format
+msgid "The quantity for %1$s must be a multiple of %2$s. Set the total to %3$s, or remove the matching items."
+msgstr ""
